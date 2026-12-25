@@ -1,6 +1,6 @@
-<img src="gambar/ikon.png" width="96" alt="Ikon Delok">
+<img src="gambar/ikon.png" width="96" alt="Ikon nDelok">
 
-# Delok
+# nDelok
 
 Aplikasi menu bar macOS untuk screenshot dan rekam layar.
 
