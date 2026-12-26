@@ -10,7 +10,8 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
 
 - **Ambil area, satu jendela, atau layar penuh** dengan hotkey. Hasilnya langsung tersalin dan bisa ditempel di mana saja.
 - **Scrolling.** nDelok menggulir halaman panjang sampai habis, lalu menyambungnya jadi satu gambar. Kamu juga bisa menggulir sendiri.
-- **Thumbnail** di pojok layar untuk menyalin, menyimpan, atau menyeret hasilnya ke aplikasi lain.
+- **Editor** yang terbuka setelah mengambil gambar. Zoom sampai pikselnya terlihat, beri kotak, lalu salin atau simpan.
+- **Thumbnail** di pojok layar sebagai gantinya, kalau kamu lebih suka langsung menyeret hasilnya ke aplikasi lain.
 - **Ulangi area terakhir** dan **tunda 3 detik**.
 - **Pengaturan** untuk format, folder, nama file, hotkey, dan tiga pilihan ikon.
 
