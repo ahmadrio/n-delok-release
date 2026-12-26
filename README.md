@@ -1,10 +1,8 @@
-<img src="gambar/ikon.png" width="96" alt="Ikon nDelok">
-
 # nDelok
 
-Aplikasi menu bar macOS untuk screenshot dan rekam layar. Gratis, tanpa akun, dan hasilnya tetap di Mac kamu.
+![nDelok: screenshot dan rekam layar dari menu bar macOS. Gratis, tanpa akun, dan tetap di Mac kamu](gambar/social-preview.png)
 
-![Studio nDelok: rekaman yang zoomnya mengikuti klik, dengan latar dan subtitle](gambar/studio.png)
+Aplikasi menu bar macOS untuk screenshot dan rekam layar. Gratis, tanpa akun, dan hasilnya tetap di Mac kamu.
 
 Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya berisi file rilis.
 
@@ -30,6 +28,8 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
 - **Pengaturan** untuk format, folder, nama file, hotkey, dan tiga pilihan ikon.
 
 ### Rekam layar
+
+![Studio nDelok: rekaman yang zoomnya mengikuti klik, dengan latar dan subtitle](gambar/studio.png)
 
 - **Rekam layar, satu jendela, atau satu area**, dengan mikrofon, suara Mac, dan webcam di jalurnya masing-masing.
 - **iPhone dan iPad** lewat kabel USB, lengkap dengan bingkai perangkatnya.
