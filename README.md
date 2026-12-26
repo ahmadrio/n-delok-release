@@ -14,9 +14,16 @@
 
 ## Fitur
 
-| Editor screenshot | Studio rekaman |
-| :---: | :---: |
-| ![Editor nDelok: sorot, nomor langkah, teks, dan panah di atas sebuah screenshot](gambar/editor.png) | ![Studio nDelok: rekaman yang zoomnya mengikuti klik, dengan latar dan subtitle](gambar/studio.png) |
+<table>
+  <tr>
+    <th width="50%">Editor screenshot</th>
+    <th width="50%">Studio rekaman</th>
+  </tr>
+  <tr>
+    <td width="50%"><img src="gambar/editor.png" width="100%" alt="Editor nDelok: sorot, nomor langkah, teks, dan panah di atas sebuah screenshot"></td>
+    <td width="50%"><img src="gambar/studio.png" width="100%" alt="Studio nDelok: rekaman yang zoomnya mengikuti klik, dengan latar dan subtitle"></td>
+  </tr>
+</table>
 
 ### Screenshot
 
