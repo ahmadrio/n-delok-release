@@ -2,8 +2,79 @@
 
 # nDelok
 
-Aplikasi menu bar macOS untuk screenshot dan rekam layar.
+Aplikasi menu bar macOS untuk screenshot, termasuk halaman panjang yang disambung otomatis. Gratis, tanpa akun, dan gambarnya tetap di Mac kamu.
 
-**Belum ada rilis.** Versi pertamanya masih dikerjakan. Kalau sudah siap, file-nya ada di halaman [Releases](../../releases).
+Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya berisi file rilis.
 
-Repo ini hanya berisi file rilis.
+## Fitur
+
+- **Ambil area, satu jendela, atau layar penuh** dengan hotkey. Hasilnya langsung tersalin dan bisa ditempel di mana saja.
+- **Scrolling.** nDelok menggulir halaman panjang sampai habis, lalu menyambungnya jadi satu gambar. Kamu juga bisa menggulir sendiri.
+- **Thumbnail** di pojok layar untuk menyalin, menyimpan, atau menyeret hasilnya ke aplikasi lain.
+- **Ulangi area terakhir** dan **tunda 3 detik**.
+- **Pengaturan** untuk format, folder, nama file, hotkey, dan tiga pilihan ikon.
+
+| Hotkey | Untuk |
+| --- | --- |
+| ⇧⌘1 | Layar penuh |
+| ⇧⌘2 | Ambil area |
+| ⇧⌘0 | Satu jendela |
+| ⇧⌘7 | Scrolling |
+
+Semuanya bisa diganti di Pengaturan.
+
+## Kebutuhan
+
+- macOS 26 ke atas.
+- Mac dengan chip Apple (M1 ke atas). Mac Intel belum didukung.
+
+## Cara memasang
+
+1. Unduh file `.dmg` dari [Releases](../../releases/latest), lalu buka.
+2. Seret **nDelok** ke folder **Applications**.
+3. Buka nDelok dari folder Applications. Ikonnya muncul di menu bar.
+
+### Kalau macOS menolak membukanya
+
+nDelok ditandatangani dengan sertifikat pribadi, bukan Developer ID dari Apple. Karena itu, macOS menahannya saat pertama kali dibuka. Ini cukup dilakukan sekali:
+
+1. Buka nDelok sampai muncul peringatan, lalu tutup peringatannya.
+2. Buka **System Settings → Privacy & Security**, lalu gulir ke bawah.
+3. Klik **Open Anyway** di samping pesan tentang nDelok, lalu buka nDelok lagi.
+
+### Memeriksa unduhan (opsional)
+
+Setiap file punya pasangan `.sha256`. Taruh keduanya di folder yang sama, lalu jalankan di Terminal:
+
+```
+shasum -a 256 -c nDelok-*.dmg.sha256
+```
+
+## Izin
+
+| Izin | Untuk | Wajib |
+| --- | --- | --- |
+| **Screen & System Audio Recording** | Mengambil gambar layar saat kamu memintanya | Ya |
+| **Accessibility** | Scrolling otomatis. Di macOS 27.3 namanya **System & App Protection Override** | Tidak. Tanpa izin ini, kamu menggulir sendiri |
+| **Notifikasi** | Memberi tahu kalau ada versi baru, sekali per versi | Tidak |
+
+nDelok menampilkan panduannya saat izin itu dibutuhkan.
+
+## Pembaruan
+
+- nDelok mengecek versi baru saat dibuka dan sekali sehari. Ini bisa dimatikan di **Pengaturan → Update**.
+- Kalau ada versi baru, ikonnya bertitik merah dan muncul baris **Perbarui** di menunya. Tidak ada yang dipasang sebelum kamu klik **Perbarui**.
+- Sebelum dipasang, nDelok memeriksa asal unduhan, SHA-256, nomor versi, dan tanda tangannya. Satu saja tidak cocok, update dibatalkan dan versi lama tetap jalan.
+- nDelok harus ada di folder Applications supaya bisa diperbarui.
+
+## Privasi
+
+Gambar dan pengaturanmu tidak dikirim ke mana pun. Satu-satunya sambungan internet adalah ke GitHub, untuk mengecek dan mengunduh versi baru.
+
+## Menghapus
+
+Pilih **Keluar** di menu nDelok, lalu hapus **nDelok** dari folder Applications. Gambar yang sudah disimpan ada di `~/Pictures/nDelok`, dan tidak ikut terhapus.
+
+## Dukungan
+
+nDelok gratis. Kalau terasa berguna, kamu bisa mendukung pengembangannya lewat [Saweria](https://saweria.co/pacedev) (Indonesia) atau [Ko-fi](https://ko-fi.com/pacedev) (luar negeri). Sukarela, dan tidak membuka fitur tambahan.
