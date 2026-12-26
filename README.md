@@ -2,11 +2,17 @@
 
 # nDelok
 
-Aplikasi menu bar macOS untuk screenshot, termasuk halaman panjang yang disambung otomatis. Gratis, tanpa akun, dan gambarnya tetap di Mac kamu.
+Aplikasi menu bar macOS untuk screenshot dan rekam layar. Gratis, tanpa akun, dan hasilnya tetap di Mac kamu.
+
+![Studio nDelok: rekaman yang zoomnya mengikuti klik, dengan latar dan subtitle](gambar/studio.png)
 
 Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya berisi file rilis.
 
 ## Fitur
+
+### Screenshot
+
+![Editor nDelok: sorot, nomor langkah, teks, dan panah di atas sebuah screenshot](gambar/editor.png)
 
 - **Ambil area, satu jendela, atau layar penuh** dengan hotkey. Hasilnya langsung tersalin dan bisa ditempel di mana saja.
 - **Scrolling.** nDelok menggulir halaman panjang sampai habis, lalu menyambungnya jadi satu gambar. Kamu juga bisa menggulir sendiri.
@@ -23,6 +29,24 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
 - **Ulangi area terakhir** dan **tunda 3 detik**.
 - **Pengaturan** untuk format, folder, nama file, hotkey, dan tiga pilihan ikon.
 
+### Rekam layar
+
+- **Rekam layar, satu jendela, atau satu area**, dengan mikrofon, suara Mac, dan webcam di jalurnya masing-masing.
+- **iPhone dan iPad** lewat kabel USB, lengkap dengan bingkai perangkatnya.
+- **Zoom otomatis** ke tempat yang kamu klik, dan gerakan kursor yang dihaluskan.
+- **Studio** yang terbuka setelah merekam:
+  - **Potong:** belah, buang, dan percepat bagian video.
+  - **Gaya:** latar, sudut, bayangan, preset, dan rasio 16:9, 1:1, atau 9:16. Webcam bisa di pojok, di samping, atau penuh.
+  - **Subtitle otomatis** dalam bahasa Indonesia atau Inggris. Teksnya bisa diedit dan disimpan sebagai `.srt`.
+  - **Sensor dan sorot** untuk menutup data pribadi atau menonjolkan satu bagian.
+  - **Suara bersih:** dengung dan bunyi kipas dikurangi.
+- **Ekspor** ke MP4 sampai 4K 60 fps, atau GIF.
+- Rekaman yang terputus karena Mac mati mendadak tetap bisa dibuka.
+
+![Rekaman iPhone di studio nDelok, dengan bingkai perangkatnya](gambar/iphone.png)
+
+### Hotkey
+
 | Hotkey | Untuk |
 | --- | --- |
 | ⇧⌘1 | Layar penuh |
@@ -30,6 +54,7 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
 | ⇧⌘0 | Satu jendela |
 | ⇧⌘7 | Scrolling |
 | ⇧⌘8 | Baca teks dan QR |
+| ⇧⌘9 | Mulai dan berhenti merekam |
 
 Semuanya bisa diganti di Pengaturan.
 
@@ -42,7 +67,7 @@ Semuanya bisa diganti di Pengaturan.
 
 1. Unduh file `.dmg` dari [Releases](../../releases/latest), lalu buka.
 2. Seret **nDelok** ke folder **Applications**.
-3. Buka nDelok dari folder Applications. Ikonnya muncul di menu bar.
+3. Buka nDelok dari folder Applications. Jendela sambutannya memandu kamu memberi izin dan mengambil screenshot pertama.
 
 ### Kalau macOS menolak membukanya
 
@@ -64,8 +89,10 @@ shasum -a 256 -c nDelok-*.dmg.sha256
 
 | Izin | Untuk | Wajib |
 | --- | --- | --- |
-| **Screen & System Audio Recording** | Mengambil gambar layar saat kamu memintanya | Ya |
-| **Accessibility** | Scrolling otomatis. Di macOS 27.3 namanya **System & App Protection Override** | Tidak. Tanpa izin ini, kamu menggulir sendiri |
+| **Screen & System Audio Recording** | Mengambil gambar dan merekam layar saat kamu memintanya | Ya |
+| **Microphone** | Merekam suaramu, kalau Mikrofon dinyalakan di panel rekam | Tidak |
+| **Camera** | Merekam wajahmu kalau Webcam dinyalakan, atau layar iPhone lewat kabel | Tidak |
+| **Accessibility** | Scrolling otomatis, dan menampilkan pintasan keyboard di rekaman. Di macOS 27.3 namanya **System & App Protection Override** | Tidak. Tanpa izin ini, kamu menggulir sendiri |
 | **Notifikasi** | Memberi tahu kalau ada versi baru, sekali per versi | Tidak |
 
 nDelok menampilkan panduannya saat izin itu dibutuhkan.
@@ -79,7 +106,9 @@ nDelok menampilkan panduannya saat izin itu dibutuhkan.
 
 ## Privasi
 
-Gambar dan pengaturanmu tidak dikirim ke mana pun. Satu-satunya sambungan internet adalah ke GitHub, untuk mengecek dan mengunduh versi baru. Teks di gambar dibaca oleh macOS di Mac kamu sendiri.
+Gambar, rekaman, dan pengaturanmu tidak dikirim ke mana pun. nDelok hanya tersambung ke GitHub, untuk mengecek dan mengunduh versi baru. Teks di gambar dan ucapan untuk subtitle diolah oleh macOS di Mac kamu sendiri. Kalau data bahasanya belum ada, macOS mengunduhnya sekali dari Apple.
+
+Dari keyboard, yang bisa dicatat hanya pintasan seperti ⌘S, dan hanya kalau kamu menyalakannya di panel rekam. Huruf yang kamu ketik tidak pernah dicatat.
 
 Riwayat menyimpan gambar aslinya, termasuk bagian yang kamu sensor, supaya sensornya masih bisa diubah. Letaknya di `~/Library/Application Support/nDelok`. Riwayat bisa dihapus atau dimatikan di **Pengaturan → Riwayat**.
 
@@ -87,8 +116,12 @@ Sensor otomatis bisa saja melewatkan sesuatu. Periksa lagi gambarnya sebelum dib
 
 ## Menghapus
 
-Pilih **Keluar** di menu nDelok, lalu hapus **nDelok** dari folder Applications. Gambar yang sudah disimpan ada di `~/Pictures/nDelok`, dan tidak ikut terhapus. Riwayatnya ada di `~/Library/Application Support/nDelok`. Hapus juga folder itu kalau tidak mau ada yang tersisa.
+Pilih **Keluar** di menu nDelok, lalu hapus **nDelok** dari folder Applications. Gambar yang sudah disimpan ada di `~/Pictures/nDelok` dan rekamannya di `~/Movies/nDelok`. Keduanya tidak ikut terhapus. Riwayatnya ada di `~/Library/Application Support/nDelok`. Hapus juga folder itu kalau tidak mau ada yang tersisa.
 
 ## Dukungan
 
 nDelok gratis. Kalau terasa berguna, kamu bisa mendukung pengembangannya lewat [Saweria](https://saweria.co/pacedev) (Indonesia) atau [Ko-fi](https://ko-fi.com/pacedev) (luar negeri). Sukarela, dan tidak membuka fitur tambahan.
+
+## Lisensi
+
+File rilis di repo ini memakai [lisensi MIT](LICENSE). Sebagian kode perekamnya disesuaikan dari Reframed, © 2026 Jan Kuri, juga berlisensi MIT. Teks lisensinya ada di dalam aplikasi, di `Contents/Resources/Lisensi`.
