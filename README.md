@@ -14,6 +14,7 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
   - **Coret:** panah melengkung, kotak, oval, teks, coretan, stabilo, nomor langkah, sorot, dan kaca pembesar.
   - **Tutup:** sensor untuk data pribadi, dan hapus objek yang tidak perlu.
   - **Rapikan:** potong, putar, ubah ukuran, gabung beberapa screenshot, dan beri latar gradasi.
+  - **Ukur:** penggaris piksel, ambil warna, dan cek kontras.
 - **Pin** gambar supaya mengambang di atas semua jendela.
 - **Thumbnail** di pojok layar sebagai gantinya, kalau kamu lebih suka langsung menyeret hasilnya ke aplikasi lain.
 - **Ulangi area terakhir** dan **tunda 3 detik**.
