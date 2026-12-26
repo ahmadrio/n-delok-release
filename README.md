@@ -15,6 +15,9 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
   - **Tutup:** sensor untuk data pribadi, dan hapus objek yang tidak perlu.
   - **Rapikan:** potong, putar, ubah ukuran, gabung beberapa screenshot, dan beri latar gradasi.
   - **Ukur:** penggaris piksel, ambil warna, dan cek kontras.
+- **Baca teks dan QR** dari area mana pun di layar. Teksnya langsung tersalin.
+- **Sensor otomatis** yang menandai atau langsung menutup email, nomor HP, nomor rekening, nomor kartu, dan API key.
+- **Riwayat** yang bisa dicari lewat nama atau teks di dalam gambar, dan dibuka lagi bersama coretannya.
 - **Pin** gambar supaya mengambang di atas semua jendela.
 - **Thumbnail** di pojok layar sebagai gantinya, kalau kamu lebih suka langsung menyeret hasilnya ke aplikasi lain.
 - **Ulangi area terakhir** dan **tunda 3 detik**.
@@ -26,6 +29,7 @@ Unduh versi terbaru di halaman [Releases](../../releases/latest). Repo ini hanya
 | ⇧⌘2 | Ambil area |
 | ⇧⌘0 | Satu jendela |
 | ⇧⌘7 | Scrolling |
+| ⇧⌘8 | Baca teks dan QR |
 
 Semuanya bisa diganti di Pengaturan.
 
@@ -75,11 +79,15 @@ nDelok menampilkan panduannya saat izin itu dibutuhkan.
 
 ## Privasi
 
-Gambar dan pengaturanmu tidak dikirim ke mana pun. Satu-satunya sambungan internet adalah ke GitHub, untuk mengecek dan mengunduh versi baru.
+Gambar dan pengaturanmu tidak dikirim ke mana pun. Satu-satunya sambungan internet adalah ke GitHub, untuk mengecek dan mengunduh versi baru. Teks di gambar dibaca oleh macOS di Mac kamu sendiri.
+
+Riwayat menyimpan gambar aslinya, termasuk bagian yang kamu sensor, supaya sensornya masih bisa diubah. Letaknya di `~/Library/Application Support/nDelok`. Riwayat bisa dihapus atau dimatikan di **Pengaturan → Riwayat**.
+
+Sensor otomatis bisa saja melewatkan sesuatu. Periksa lagi gambarnya sebelum dibagikan.
 
 ## Menghapus
 
-Pilih **Keluar** di menu nDelok, lalu hapus **nDelok** dari folder Applications. Gambar yang sudah disimpan ada di `~/Pictures/nDelok`, dan tidak ikut terhapus.
+Pilih **Keluar** di menu nDelok, lalu hapus **nDelok** dari folder Applications. Gambar yang sudah disimpan ada di `~/Pictures/nDelok`, dan tidak ikut terhapus. Riwayatnya ada di `~/Library/Application Support/nDelok`. Hapus juga folder itu kalau tidak mau ada yang tersisa.
 
 ## Dukungan
 
